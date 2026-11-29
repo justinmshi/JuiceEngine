@@ -13,7 +13,6 @@ void DebugService::log(std::string msg) const {
 
 void DebugService::update() {
   InputService* inputService = InputService::instance();
-
   if (!inputService)
     return;
 
@@ -27,7 +26,7 @@ void DebugService::update() {
 
   if (inputService->getKeyDown(InputKeyCode::E)) {
     Ent ent;
-    std::println("Ent Id = {}", ent.id());
+    log(std::format("Ent Id = {}", ent.id()));
   }
 
   //if (inputService->getKeyDown(InputKeyCode::S)) {

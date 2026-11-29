@@ -11,6 +11,5 @@ void FrameHandler::frame() const {
 void FrameHandler::update(Updatable* updatable) const {
   if (!updatable || !updatable->mIsActive)
     return;
-
   updatable->update();
 }

@@ -1,7 +1,17 @@
-#include "Ent.h"
+#include <variant>
 
-Ent::Ent(Json json) {
-  // TODO
+#include "Ent.h"
+#include "Utils/Json.h"
+#include "Transform.h"
+
+Ent::Ent(const Json& json) {
+  const JsonObject* obj = std::get_if<JsonObject>(&json);
+  if (!obj)
+    return;
+  if (obj->contains("transform")) {
+    const Json& transformJson = obj->at("transform");
+    mTransform = Transform(transformJson);
+  }
 }
 
 Ent* Ent::parent() {

@@ -25,7 +25,6 @@ public:
   static void initInstance() {
     if (mInstance)
       return;
-
     mInstance = std::unique_ptr<T>(new T);
     static_cast<Singleton*>(mInstance.get())->init();
   }

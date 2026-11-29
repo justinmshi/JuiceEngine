@@ -10,7 +10,7 @@
 class Scene final {
 public:
   Scene() = default;
-  Scene(Json json);
+  Scene(const Json& json);
 
 private:
   std::unordered_map<Id<Ent>, std::unique_ptr<Ent>> mEnts;

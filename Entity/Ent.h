@@ -13,7 +13,7 @@ public:
   Transform mTransform;
 
   Ent() = default;
-  Ent(Json json);
+  Ent(const Json& json);
 
   Ent* parent();
   void setParent(Ent* parent);

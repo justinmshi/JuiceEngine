@@ -149,11 +149,12 @@
     <ClCompile Include="Core\run.cpp" />
     <ClCompile Include="Debug\DebugService.cpp" />
     <ClCompile Include="Entity\Ent.cpp" />
+    <ClCompile Include="Entity\Transform.cpp" />
     <ClCompile Include="Input\InputService.cpp" />
     <ClCompile Include="Input\WindowsInputHandler.cpp" />
     <ClCompile Include="Scene\Scene.cpp" />
     <ClCompile Include="Scene\SceneManager.cpp" />
-    <ClCompile Include="Utils\JsonParser.cpp" />
+    <ClCompile Include="Utils\JsonReader.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Core\FrameHandler.h" />
@@ -178,7 +179,7 @@
     <ClInclude Include="Scene\Scene.h" />
     <ClInclude Include="Scene\SceneManager.h" />
     <ClInclude Include="Utils\Json.h" />
-    <ClInclude Include="Utils\JsonParser.h" />
+    <ClInclude Include="Utils\JsonReader.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Default.jescene" />

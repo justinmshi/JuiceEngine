@@ -39,13 +39,16 @@
     <ClCompile Include="Scene\SceneManager.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Utils\JsonParser.cpp">
+    <ClCompile Include="Utils\JsonReader.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Entity\Ent.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Scene\Scene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\Transform.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -116,7 +119,7 @@
     <ClInclude Include="Utils\Json.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Utils\JsonParser.h">
+    <ClInclude Include="Utils\JsonReader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

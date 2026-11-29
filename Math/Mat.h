@@ -1,11 +1,13 @@
 #pragma once
 
 #include <concepts>
+#include <variant>
 #include <string>
 #include <format>
 #include <array>
 
 #include "Core/arithmetics.h"
+#include "Utils/Json.h"
 #include "Vec.h"
 
 template<typename T, u8 M, u8 N>
@@ -23,6 +25,18 @@ public:
   }
 
   Mat() = default;
+
+  Mat(const Json& json) {
+    const JsonArray* arr = std::get_if<JsonArray>(&json);
+    if (!arr || arr->size() > M * N)
+      return;
+    for (u8 i = 0; i < arr->size(); i++) {
+      const f64* elNum = std::get_if<f64>(&arr->at(i));
+      if (!elNum)
+        continue;
+      at(i) = *elNum;
+    }
+  }
 
   template<typename... Els>
     requires (... && std::convertible_to<Els, T>) && (sizeof...(Els) <= M * N)

@@ -18,7 +18,11 @@ public:
     requires std::convertible_to<U, u64>
   Id(U val): mVal(val) {}
 
-  bool operator==(Id other) const = default;
+  bool operator==(const Id& other) const = default;
+
+  operator u64() const {
+    return mVal;
+  }
 
 private:
   u64 mVal;
@@ -41,6 +45,6 @@ public:
   }
 
   std::format_context::iterator format(Id<T> id, std::format_context& ctx) const {
-    return std::format_to(ctx.out(), "{}", id.mVal);
+    return std::format_to(ctx.out(), "{}", static_cast<u64>(id));
   }
 };

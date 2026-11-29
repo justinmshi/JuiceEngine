@@ -35,7 +35,6 @@ void InputService::update() {
 
     if (!mHandler)
       continue;
-
     bool key = mHandler->getKey(keyCode);
     if (key && !mDown.contains(keyCode) || !key && mDown.contains(keyCode))
       mDirty.insert(keyCode);

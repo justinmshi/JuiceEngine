@@ -49,10 +49,8 @@ bool WindowsInputHandler::getKey(InputKeyCode keyCode) const {
     {InputKeyCode::Z, 'Z'},
     {InputKeyCode::BACKTICK, VK_OEM_3}
     });
-
   if (!keyMap.contains(keyCode))
     return false;
-
   return GetAsyncKeyState(keyMap[keyCode]) & 0x8000;
 }
 #endif
