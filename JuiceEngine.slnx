@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JuiceEngine.vcxproj" Id="207c48fd-b16c-43ae-9aa0-427f4222efee" />
+</Solution>
