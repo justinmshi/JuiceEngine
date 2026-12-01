@@ -41,3 +41,7 @@ Scene::Scene(const Json& json) {
     }
   }
 }
+
+const std::unordered_map<Id<Ent>, std::unique_ptr<Ent>>& Scene::ents() {
+  return mEnts;
+}

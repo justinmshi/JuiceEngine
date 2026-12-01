@@ -5,7 +5,7 @@
 #include "Input/InputService.h"
 #include "Input/InputKeyCode.h"
 #include "Entity/Ent.h"
-//#include "Scene/SceneManager.h"
+#include "Scene/SceneManager.h"
 
 void DebugService::log(std::string msg) const {
   std::println("{}", msg);
@@ -29,16 +29,13 @@ void DebugService::update() {
     log(std::format("Ent Id = {}", ent.id()));
   }
 
-  //if (inputService->getKeyDown(InputKeyCode::S)) {
-  //  SceneManager* sceneManager = SceneManager::instance();
-  //  for (auto& [id, ent] : sceneManager->scene()->mEnts) {
-  //    std::println("Ent Id = {} Parent Id = {}", static_cast<u64>(id), ent->parent() ? static_cast<u64>(ent->parent()->id()) : -1);
-  //    for (u8 i = 0; i < 4; i++) {
-  //      for (u8 j = 0; j < 4; j++)
-  //        std::print("{}, ", ent->mTransform.mMat.at(i, j));
-
-  //      std::println();
-  //    }
-  //  }
-  //}
+  if (inputService->getKeyDown(InputKeyCode::S)) {
+    SceneManager* sceneManager = SceneManager::instance();
+    for (const auto& [id, ent] : sceneManager->scene()->ents()) {
+      log(std::format("Ent Id = {}", ent->id()));
+      if (ent->parent())
+        log(std::format("Parent Id = {}", ent->parent()->id()));
+      log(ent->mTransform.mMat);
+    }
+  }
 }

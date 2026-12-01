@@ -12,6 +12,8 @@ public:
   Scene() = default;
   Scene(const Json& json);
 
+  const std::unordered_map<Id<Ent>, std::unique_ptr<Ent>>& ents();
+
 private:
   std::unordered_map<Id<Ent>, std::unique_ptr<Ent>> mEnts;
 };

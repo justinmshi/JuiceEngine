@@ -47,12 +47,12 @@ static JsonArray readArr(std::ifstream& file) {
     file.ignore(1);
     ch = skipWhitespace(file);
     if (ch == ']') {
-      file.ignore(1);
       break;
     }
     json.push_back(readJson(file));
     ch = skipWhitespace(file);
   } while (ch == ',');
+  file.ignore(1);
   return json;
 }
 
@@ -63,7 +63,6 @@ static JsonObject readObj(std::ifstream& file) {
     file.ignore(1);
     ch = skipWhitespace(file);
     if (ch == '}') {
-      file.ignore(1);
       break;
     }
     std::string key = readStr(file);
@@ -73,6 +72,7 @@ static JsonObject readObj(std::ifstream& file) {
     json[key] = readJson(file);
     ch = skipWhitespace(file);
   } while (ch == ',');
+  file.ignore(1);
   return json;
 }
 

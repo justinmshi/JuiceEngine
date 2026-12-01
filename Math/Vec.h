@@ -72,7 +72,7 @@ public:
     return *this * (1 / constant);
   }
 
-  std::string str() const {
+  operator std::string() const {
     std::string result = std::format("[{}] = {}", 0, at(0));
     for (u8 i = 1; i < N; i++)
       result += std::format(", [{}] = {}", i, at(i));
