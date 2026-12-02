@@ -7,7 +7,7 @@
 #include "Core/Service.h"
 #include "InputHandler.h"
 
-enum class InputKeyCode: u8;
+enum class InputKeyCode : u8;
 
 DEFINE_SERVICE(Input)
 public:
@@ -22,4 +22,4 @@ private:
 
   void init() override;
   void update() override;
-  END_DEFINE_SERVICE
+};

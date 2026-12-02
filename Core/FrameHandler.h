@@ -10,4 +10,4 @@ public:
 
 private:
   void update(Updatable* updatable) const;
-  END_DEFINE_SINGLETON
+};

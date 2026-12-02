@@ -2,7 +2,7 @@
 
 #include "Core/arithmetics.h"
 
-enum class InputKeyCode: u8 {
+enum class InputKeyCode : u8 {
   L_MOUSE,
   R_MOUSE,
   LEFT,

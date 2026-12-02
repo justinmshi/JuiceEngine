@@ -15,4 +15,4 @@ private:
   std::unique_ptr<Scene> mScene;
 
   void init() override;
-  END_DEFINE_SINGLETON
+};

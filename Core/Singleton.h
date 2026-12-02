@@ -2,12 +2,12 @@
 
 #include <memory>
 
-#define DEFINE_SINGLETON(name) class name final: public Singleton<name> {\
-  friend Singleton<name>;\
-\
-private:\
-  name() = default;
-#define END_DEFINE_SINGLETON };
+#define DEFINE_SINGLETON(name) \
+  class name final: public Singleton<name> {\
+    friend Singleton<name>;\
+  \
+  private:\
+    name() = default;
 
 template<typename T>
 class Service;

@@ -16,7 +16,7 @@ public:
 
   template<typename U>
     requires std::convertible_to<U, u64>
-  Id(U val): mVal(val) {}
+  Id(U val) : mVal(val) {}
 
   bool operator==(const Id& other) const = default;
 

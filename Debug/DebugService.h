@@ -12,4 +12,4 @@ private:
   bool mIsEnabled = false;
 
   void update() override;
-  END_DEFINE_SERVICE
+};

@@ -20,6 +20,6 @@ using Json = std::variant<
   std::nullptr_t
 >;
 
-struct JsonArray final: public std::vector<Json> {};
+struct JsonArray final : public std::vector<Json> {};
 
-struct JsonObject final: public std::unordered_map<std::string, Json> {};
+struct JsonObject final : public std::unordered_map<std::string, Json> {};

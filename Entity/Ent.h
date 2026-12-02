@@ -8,7 +8,7 @@
 #include "Utils/Json.h"
 #include "Core/Id.h"
 
-class Ent final: public Identifiable<Ent>, public Updatable {
+class Ent final : public Identifiable<Ent>, public Updatable {
 public:
   Transform mTransform;
 

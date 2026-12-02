@@ -20,7 +20,7 @@ public:
       for (u8 i = 0; i < M; i++)
         result.at(i, i) = 1;
       return result;
-    }();
+      }();
     return identity;
   }
 
@@ -132,7 +132,7 @@ public:
   }
 
 private:
-  std::array<T, M* N> mEls {};
+  std::array<T, M* N> mEls{};
 };
 
 template<typename T, u8 M, u8 N>

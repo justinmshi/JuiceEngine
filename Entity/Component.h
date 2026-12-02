@@ -2,7 +2,7 @@
 
 #include "Core/Updatable.h"
 
-class Component: public Updatable {
+class Component : public Updatable {
 protected:
   Component() = default;
 

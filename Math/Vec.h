@@ -111,7 +111,7 @@ public:
   }
 
 private:
-  std::array<T, N> mEls {};
+  std::array<T, N> mEls{};
 };
 
 template<typename T, u8 N>

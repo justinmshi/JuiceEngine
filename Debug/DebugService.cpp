@@ -31,11 +31,12 @@ void DebugService::update() {
 
   if (inputService->getKeyDown(InputKeyCode::S)) {
     SceneManager* sceneManager = SceneManager::instance();
-    for (const auto& [id, ent] : sceneManager->scene()->ents()) {
-      log(std::format("Ent Id = {}", ent->id()));
-      if (ent->parent())
-        log(std::format("Parent Id = {}", ent->parent()->id()));
-      log(ent->mTransform.mMat);
-    }
+    if (sceneManager)
+      for (const auto& [id, ent] : sceneManager->scene()->ents()) {
+        log(std::format("Ent Id = {}", ent->id()));
+        if (ent->parent())
+          log(std::format("Parent Id = {}", ent->parent()->id()));
+        log(ent->mTransform.mMat);
+      }
   }
 }
